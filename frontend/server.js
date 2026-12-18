@@ -2,7 +2,7 @@ const express = require("express");
 const path = require("path");
 
 const app = express();
-const PORT = 3000;
+const PORT = 3001;
 const BACKEND_URL = process.env.BACKEND_URL || "http://backend:5000";
 
 app.use(express.urlencoded({ extended: true }));
